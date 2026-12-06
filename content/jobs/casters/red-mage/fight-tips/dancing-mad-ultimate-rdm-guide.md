@@ -120,8 +120,6 @@ If your mitigation plan has you using Addle to cover both the first confetti kno
 
 # Phase Two: God Kefka
 
-
-
 Prepare a Dualcast in the downtime before this phase; if you used Fleche in the last recommended spot, it will be available in the first weave window. From here, you have a couple of options. 
 
 * Performing three more Dualcast pairs will align you perfectly to perform a triple combo, with the second combo aligning with either a 12e3 buff window or a 123e buff window, depending on your comfort with hitting the tighter 12e3 window. This triple combo is particularly great when you’re trying to prog p3, as it gives you a very solid p2 pot for damage. 
@@ -152,8 +150,6 @@ Additionally, there is a lot of leniency on your use of Fleche and Contre Sixte 
 ## Mitigation Tips
 
 Study your plan, and don’t underestimate the damage from the Forsaken cast. Having Magick Barrier for that cast is extremely helpful.
-
-
 
 # Phase Three: Exdeath and Chaos
 
@@ -195,8 +191,6 @@ Once you are making the DPS check comfortably, you will want to save as much man
 
 If your mitigation plan asks you to use Magick Barrier on the first set of BoA debuffs, you can queue it up to weave it after spending both Grand Impact and Acceleration during the first Thunder III cast. It will barely catch the debuffs (regardless of whether it’s fire or water first), and then will also cover the first hit of the following Thunder III tankbuster. However, it’s more important for this Barrier to cover the debuff resolution, so if you experience any issues with timing, simply weave it in the prior weave window.
 
-
-
 # Phase Four: Kefka Says
 
 There aren’t really any concerning movements in this phase, since all of the movements are quite short. Your Dualcast alignment generally doesn’t impact how easily you can do the movement in this phase. After spending a charge of Acceleration after your initial burst to avoid overcap (or to help with movement if you reopen with a double combo), Acceleration can be entirely reserved for resolving Stillness/Motion.
@@ -214,8 +208,6 @@ That being said, if you do enter p5 with held resources, you will likely have ei
 ## Mitigation Tips
 
 Study your plan, and don’t miss your use of Magick Barrier! The start of this phase hits like a truck, so any leg up you can gain here is very important. Your healers will thank you!
-
-
 
 # Phase Five: Ultima Kefka
 
@@ -245,15 +237,11 @@ If you timed your Manafication usage at the first buff window of the phase as de
 
 Addle usage in this phase can be quite tight if you are expected to Addle the second half of the Forsaken sequence. If using Addle on the second Ultima Repeater, you will ideally want to use it about one GCD after the third tower in Celestriad, meaning in either the first or second weave window of the melee combo you start after Celestriad. If you just want to catch the Ultima Repeater, you can use it after arriving in your final tower, but it’s better to use it in this tighter late window to cover both of the Fell Forces autos after Ultima Repeater.
 
-
-
 # Clear PoVs
 
 God Onokowo: <https://www.twitch.tv/videos/2842887398>
 
 Hildegard Adler (3rd GCD buffs): <https://www.youtube.com/watch?v=r-kWG69XTNo>
-
-
 
 #### Authors
 
